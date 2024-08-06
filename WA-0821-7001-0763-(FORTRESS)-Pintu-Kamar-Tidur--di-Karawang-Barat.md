@@ -1,5 +1,6 @@
 
-![Sukabumi](https://github.com/user-attachments/assets/715a4584-07c1-4173-bf8c-a604fdc5e8c2)
+![Sukabumi3](https://github.com/user-attachments/assets/d47f9dd3-bc9d-4bd7-8263-6eb0995debb0)
+
 
 # WA 0821 7001 0763 (FORTRESS) Pintu Kamar Tidur  di Karawang, Pintu Kamar Tidur  di Majalengka, Pintu Kamar Tidur  di Purwakarta, Pintu Kamar Tidur  di Sukabumi, Pintu Kamar Tidur  di Tasikmalaya.
 
